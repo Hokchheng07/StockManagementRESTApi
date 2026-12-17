@@ -53,8 +53,7 @@ public class ProductInitialization {
         Product product = new Product();
         product.setName(name);
         product.setDescription(description);
-        product.setPrice(new BigDecimal(price));
-        product.setQuantity(quantity);
+        product.setPriceOut(new BigDecimal(price));
         product.setIsAvailable(isAvailable);
         product.setCategory(category);
         return product;

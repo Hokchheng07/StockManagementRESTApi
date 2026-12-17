@@ -1,10 +1,10 @@
-package comspring.restfulapim2;
+package comspring.stockms;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class RestfulApiM2ApplicationTests {
+class stockmsApplicationTests {
 
     @Test
     void contextLoads() {

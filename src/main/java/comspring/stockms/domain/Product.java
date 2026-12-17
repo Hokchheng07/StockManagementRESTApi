@@ -5,6 +5,8 @@ import jakarta.validation.constraints.Positive;
 import lombok.*;
 
 import java.math.BigDecimal;
+import java.util.List;
+
 @Getter
 @Setter
 @AllArgsConstructor
@@ -35,21 +37,33 @@ public class Product {
     )
     @Positive
 
-    private BigDecimal price;
+    private BigDecimal priceOut;
 
-    @Column(
-            nullable = false
-    )
+    @Column(nullable = false)
+    @Positive
+    private BigDecimal unitPrice;
 
-    private Integer quantity;
+    @Column(columnDefinition = "TEXT")
+    private String skuCode;
 
     @Column(
             nullable = false
     )
     private Boolean isAvailable;
 
+    private Integer alertQty;
+
     @ManyToOne
     private Category category;
 
+    @ManyToOne
+    private Supplier supplier;
 
+    private String unitOfMeasurement;
+
+    @OneToMany(mappedBy = "product")
+    private List<Inventory> inventories;
+
+    @OneToMany(mappedBy = "product")
+    private List<StockTransaction> stockTransactions;
 }

@@ -1,13 +1,13 @@
 spring:
   application:
-    name: restfulApi-m2
+    name: stockms
   datasource:
-    url: jdbc:postgresql://localhost:4001/m2_db
-    username: m2_user
-    password: m2_pass
+    url: jdbc:postgresql://localhost:5432/m2-stock-ms
+    username: postgres
+    password: Qwer1234!
   jpa:
     hibernate:
-      ddl-auto: update
+      ddl-auto: create-drop
     show-sql: true
     properties:
       hibernate.format_sql: true

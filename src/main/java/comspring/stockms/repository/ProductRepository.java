@@ -11,7 +11,7 @@ public interface ProductRepository extends JpaRepository<Product, Integer> {
     @Query("""
         SELECT p
         FROM Product AS p
-        WHERE p.isAvailable = :isAvailable AND p.quantity > :quantity
+        WHERE p.isAvailable = :isAvailable AND (SELECT COALESCE(SUM(i.quantity), 0) FROM Inventory AS i WHERE i.product = p) > :quantity
     """)
     List<Product> findAvailableProducts(Boolean isAvailable,
                                         Integer quantity);
