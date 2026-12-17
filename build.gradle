@@ -6,7 +6,7 @@ plugins {
 
 group = 'com-Spring'
 version = '0.0.1-SNAPSHOT'
-description = 'restfulApi-m2'
+description = 'stockManagement'
 
 java {
     toolchain {

@@ -1,6 +1,7 @@
 package comspring.restfulapim2.repository;
 
-import comspring.restfulapim2.domain.Category;
+import comspring.stockms.domain.Category;
+import comspring.stockms.repository.CategoryRepository;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
